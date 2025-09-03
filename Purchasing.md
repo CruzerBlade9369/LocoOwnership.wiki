@@ -1,4 +1,3 @@
-# Purchasing
 Any locomotives purchased will be listed in career manager work trains menu like any other work train. However, they will not appear in the comms radio. Purchased locomotives behave similarly to demonstrator, they are persistent and paintable. However, they do have limitations (see [FAQ](https://github.com/CruzerBlade9369/LocoOwnership/wiki#my-game-reset-and-my-owned-locos-are-gone)).
 
 Before purchasing locomotives, there are parameters you need to fulfill:
