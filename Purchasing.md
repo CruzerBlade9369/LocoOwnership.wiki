@@ -3,7 +3,7 @@ Any locomotives purchased will be listed in career manager work trains menu like
 
 Before purchasing locomotives, there are parameters you need to fulfill:
 * Sufficient funds
-* Fully restore the demonstrator of the locomotive type
+* Fully restore the demonstrator of the locomotive type to running condition
 * Own the required licenses:
 * * Manual service license
 * * Respective locomotive license
