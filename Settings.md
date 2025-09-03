@@ -1,5 +1,6 @@
 ## Main settings
 * **Locomotives cost nothing in sandbox**
+
 Locomotives will not have purchase costs when purchasing in sandbox. Disabled by default.
 * **Locomotives cost nothing at all**
 Locomotives will not have purchase costs regardless of gamemode. Overrides cost nothing in sandbox. Disabled by default.
