@@ -8,4 +8,7 @@ Before purchasing locomotives, there are parameters you need to fulfill:
 * * Respective locomotive license
 * Fees must be cleared for the specific locomotive
 * Locomotive has to be naturally spawned (see [FAQ](https://github.com/CruzerBlade9369/LocoOwnership/wiki#i-cant-buy-a-loco-spawned-from-the-comms-radio))
-* Not own more than 16 locomotives at a time (limit customizable)
+* Number of owned locomotives must not exceed set limit
+
+## Catalog vs license pricing
+By default, Loco Ownership sets purchase price for locomotives based on the listed catalog price, which is then stored to calculate resell price. Optionally, players can purchase locomotives based on the respective license price hooked to a multiplier (2x by default).
