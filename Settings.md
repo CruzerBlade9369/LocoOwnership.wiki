@@ -1,30 +1,30 @@
 ## Main settings
-* **Locomotives cost nothing in sandbox**
-* * Locomotives will not have purchase costs when purchasing in sandbox. Disabled by default.
-* **Locomotives cost nothing at all**
-* * Locomotives will not have purchase costs regardless of gamemode. Overrides cost nothing in sandbox. Disabled by default.
-* **Free locomotive requesting**
-* * Requesting locomotives will not have costs. Disabled by default.
-* **Purchasing locomotives does not require demonstrator restoration**
-* * Bypasses demonstrator restoration requirement to purchase a locomotive type. Disabled by default.
-* **The funny**
-* * [REDACTED]. Disabled by default.
-* **Maximum number of owned locomotives**
-* * Sets the limit of how many locomotives can be owned. Ranges from 1 to 30, 16 by default.
-* **Locomotive buy/sell price multiplier**
-* * Price multiplier/divisor for purchasing with license pricing system and legacy selling system. Ranges from 2 to 100, 2 by default.
-* **Use locomotive catalog prices for purchase**
-* * Uses catalog prices when purchasing a locomotive. Enabled by default.
-* **Dynamic resell price**
-* * Wear and damage affects resell price and allows locos to be sold without being serviced. Enabled by default.
+* **Locomotives cost nothing in sandbox**  
+Locomotives will not have purchase costs when purchasing in sandbox. Disabled by default.
+* **Locomotives cost nothing at all**  
+Locomotives will not have purchase costs regardless of gamemode. Overrides cost nothing in sandbox. Disabled by default.
+* **Free locomotive requesting**  
+Requesting locomotives will not have costs. Disabled by default.
+* **Purchasing locomotives does not require demonstrator restoration**  
+Bypasses demonstrator restoration requirement to purchase a locomotive type. Disabled by default.
+* **The funny**  
+[REDACTED]. Disabled by default.
+* **Maximum number of owned locomotives**  
+Sets the limit of how many locomotives can be owned. Ranges from 1 to 30, 16 by default.
+* **Locomotive buy/sell price multiplier**  
+Price multiplier/divisor for purchasing with license pricing system and legacy selling system. Ranges from 2 to 100, 2 by default.
+* **Use locomotive catalog prices for purchase**  
+Uses catalog prices when purchasing a locomotive. Enabled by default.
+* **Dynamic resell price**  
+Wear and damage affects resell price and allows locos to be sold without being serviced. Enabled by default.
 
 ## Debug functions
 Debug functions are only accessible when logging is enabled.
-* **Validate owned cars**
-* * Triggers owned cars validation and checks if any owned cars have disappeared.
-* **Print all owned cars data to console**
-* * Prints all owned cars data (Car GUID, car ID, initial purchase price) to console.
-* **Count trainsets**
-* * Prints the count of purchased locomotives as sets.
-* **Count individual loco units**
-* * Prints the count of individual loco units, not grouped as sets.
+* **Validate owned cars**  
+Triggers owned cars validation and checks if any owned cars have disappeared.
+* **Print all owned cars data to console**  
+Prints all owned cars data (Car GUID, car ID, initial purchase price) to console.
+* **Count trainsets**  
+Prints the count of purchased locomotives as sets.
+* **Count individual loco units**  
+Prints the count of individual loco units, not grouped as sets.
