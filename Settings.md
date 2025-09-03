@@ -11,6 +11,8 @@ Bypasses demonstrator restoration requirement to purchase a locomotive type. Dis
 [REDACTED]. Disabled by default.
 * **Maximum number of owned locomotives**  
 Sets the limit of how many locomotives can be owned. Ranges from 1 to 30, 16 by default.
+* **Loco requesting price rate per km**  
+Sets the rate for locomotive request pricing, per kilometer. Ranges from 1250 to 10000, 2500 by default.
 * **Locomotive buy/sell price multiplier**  
 Price multiplier/divisor for purchasing with license pricing system and legacy selling system. Ranges from 2 to 100, 2 by default.
 * **Use locomotive catalog prices for purchase**  
