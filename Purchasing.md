@@ -4,6 +4,7 @@ Before purchasing locomotives, there are parameters you need to fulfill:
 * Sufficient funds
 * Trainset must be valid for multipart locos
 * Fully restore the demonstrator of the locomotive type to running condition
+* * CCL locomotives are not bound by this requirement
 * Own the required licenses:
 * * Manual service license
 * * Respective locomotive license
