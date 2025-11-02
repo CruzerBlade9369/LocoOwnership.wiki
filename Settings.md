@@ -6,7 +6,7 @@ Locomotives will not have purchase costs regardless of gamemode. Overrides cost 
 * **Free locomotive requesting**  
 Requesting locomotives will not have costs. Disabled by default.
 * **Purchasing locomotives does not require demonstrator restoration**  
-Bypasses demonstrator restoration requirement to purchase a locomotive type. Disabled by default.
+Bypasses demonstrator restoration requirement to purchase a locomotive type. Does not apply to CCL locomotives. Disabled by default.
 * **The funny**  
 [REDACTED]. Disabled by default.
 * **Maximum number of owned locomotives**  
