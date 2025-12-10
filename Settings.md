@@ -8,7 +8,7 @@ Requesting locomotives will not have costs. Disabled by default.
 * **Purchasing locomotives does not require demonstrator restoration**  
 Bypasses demonstrator restoration requirement to purchase a locomotive type. Does not apply to CCL locomotives. Disabled by default.
 * **The funny**  
-[REDACTED]. Disabled by default.
+[[REDACTED](https://discord.com/channels/332511223536943105/560262776673796157/1278018696815837235)]. Disabled by default.
 * **Maximum number of owned locomotives**  
 Sets the limit of how many locomotives can be owned. Ranges from 1 to 30, 16 by default.
 * **Loco requesting price rate per km**  
