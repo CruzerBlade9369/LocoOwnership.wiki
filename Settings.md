@@ -23,7 +23,7 @@ Wear and damage affects resell price and allows locos to be sold without being s
 ## Debug functions
 Debug functions are only accessible when logging is enabled.
 * **Validate owned cars**  
-Triggers owned cars validation and checks if any owned cars have disappeared.
+~~Triggers owned cars validation and checks if any owned cars have disappeared.~~ Removed as of v1.7.0.
 * **Print all owned cars data to console**  
 Prints all owned cars data (Car GUID, car ID, initial purchase price) to console.
 * **Count trainsets**  
