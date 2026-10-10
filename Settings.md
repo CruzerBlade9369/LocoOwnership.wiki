@@ -29,4 +29,4 @@ Prints all owned cars data (Car GUID, car ID, initial purchase price) to console
 * **Count trainsets**  
 Prints the count of purchased locomotives as sets.
 * **Count individual loco units**  
-Prints the count of individual loco units, not grouped as sets.
+Prints the count of individual loco units, not grouped as sets. This will not include tenders or any C-xxx units.
