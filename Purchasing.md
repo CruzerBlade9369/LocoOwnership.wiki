@@ -9,7 +9,7 @@ Before purchasing locomotives, there are parameters you need to fulfill:
 * * Manual service license
 * * Respective locomotive license
 * Fees must be cleared for the specific locomotive
-* Locomotive has to be naturally spawned (see [FAQ](https://github.com/CruzerBlade9369/LocoOwnership/wiki#i-cant-buy-a-loco-spawned-from-the-comms-radio))
+* ~~Locomotive has to be naturally spawned (see [FAQ](https://github.com/CruzerBlade9369/LocoOwnership/wiki#i-cant-buy-a-loco-spawned-from-the-comms-radio))~~ This is no longer the case as of v1.7.0.
 * Number of owned locomotives must not exceed set limit
 
 ## Catalog vs license pricing
